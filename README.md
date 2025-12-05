@@ -1,2 +1,2 @@
 # Word-Counter
-Advanced Python Webcounter
+Advanced Python Wordcounter
